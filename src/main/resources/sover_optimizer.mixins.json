@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.sover.optimizer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "ClientPacketListenerMixin",
+    "ClientPacketListenerEntityMixin",
+    "MinecraftMixin",
+    "EntityRendererMixin",
+    "ItemEntityRenderStateMixin",
+    "ItemEntityRendererMixin",
+    "AbstractContainerScreenAccessor",
+    "AbstractContainerScreenMouseMixin",
+    "MultiPlayerGameModeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

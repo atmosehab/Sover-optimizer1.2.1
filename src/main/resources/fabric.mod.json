@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "sover_optimizer",
+  "version": "${version}",
+  "name": "Sover Optimizer",
+  "description": "Made by Djer_. Client-side utilities for Minecraft 1.21.11: scalable nametags, totem HUD, player totem-pop tracker, equipment durability HUD, inventory HUD, sort/merge/save-load layout, dropped-item scale, mouse-tweaks style inventory controls, custom entity hitboxes, and real ping/FPS HUD — all with a movable HUD editor and performance-minded caches.",
+  "authors": ["Djer_"],
+  "license": "MIT",
+  "icon": "assets/sover_optimizer/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.sover.optimizer.SoverOptimizerClient"],
+    "modmenu": ["dev.sover.optimizer.gui.SoverModMenu"]
+  },
+  "mixins": [
+    { "config": "sover_optimizer.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "sodium": "*"
+  }
+}
